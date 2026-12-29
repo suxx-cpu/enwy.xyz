@@ -83,6 +83,21 @@ window.TW = {
       // ilagay ang mp3 sa assets/music/manok.mp3
       music: { title: "enwy.xyz", artist: "", src: "assets/music/enwy.mp3" }
     },
+    {
+      "name": "KUSHY",
+      "avatar": "assets/crew/kushy-my8eolh7.webp",
+      "discordId": "1184480735114039391",
+      "bio": [
+        "love tastes like poison."
+      ],
+      "scene": "langit",
+      "art": "assets/crew/kushy-my8eolh7-bg.jpg",
+      "music": {
+        "title": "kushy",
+        "artist": "",
+        "src": "assets/music/kushy-my8eolh7.mp3"
+      }
+    }
     
     
     
