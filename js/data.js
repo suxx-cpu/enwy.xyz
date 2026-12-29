@@ -154,17 +154,7 @@ window.TW = {
         discord: "https://discord.gg/BymMebhWM"
       }
     },
-    {
-      name: "JINWOO",
-      avatar: "assets/crew/jinwoo.jpg",
-      scene: "banner",                     // MADE4STREETS banner bilang 3D background
-      art: "assets/crew/jinwoo-bg.jpg",
-      discordId: "718683989401141310",
-      extraServers: [                      // dagdag na server sa "MGA SERVER" card niya lang
-        { name: "M4S", desc: "made4streets studio", tag: "m4s", members: "", icon: "assets/servers/m4s-icon.png", banner: "assets/crew/jinwoo-bg.jpg", color: "#b000b8", invite: "" }   // ilagay ang discord invite link sa invite
-      ],
-      music: { title: "Balewala", artist: "lonnie", src: "assets/music/jinwoo.mp3" }
-    },
+    
     
     
     
