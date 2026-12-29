@@ -224,16 +224,7 @@ window.TW = {
       // ilagay ang mp3 sa assets/music/mishi.mp3
       music: { title: "Clubhouse", artist: "Mac Miller", src: "assets/music/mishi.mp3" }
     },
-    {
-      name: "KELLY",
-      avatar: "assets/crew/kelly.jpg",
-      scene: "ukit",                       // black & white na litrato bilang 3D na papel na nakalutang
-      art: "assets/crew/kelly-bg.jpg",
-      artPos: [0.215, 0.02, 0.92],         // pwesto ng litrato (x, y, laki): nasa pagitan ng avatar at ng server card ang mukha
-      accent: "#ffffff",                   // rosas
-      bio: ["kay manok lungs"],
-      music: { title: "Urong; Sulong", artist: "kiyo, Alisson Shore", src: "assets/music/kelly.mp3" }
-    },
+    
     
     
     
