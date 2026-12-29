@@ -118,16 +118,7 @@ window.TW = {
         "src": "assets/music/xua-my8f2gmq.mp3"
       }
     },
-    {
-      "name": "SULASOK.TV",
-      "avatar": "assets/crew/sulasok-tv-my8jjuvs.png",
-      "discordId": "829973778125553685",
-      "bio": [
-        "supot"
-      ],
-      "scene": "banner",
-      "art": "assets/crew/sulasok-tv-my8jjuvs-bg.jpg"
-    }
+    
     
     
     
