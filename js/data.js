@@ -190,15 +190,7 @@ window.TW = {
         discord: "https://discord.gg/BymMebhWM"
       }
     },
-    {
-      name: "PRXNCE",
-      avatar: "assets/crew/prxnce.jpg",
-      scene: "silweta",                    // itim na silweta sa maliwanag na likod
-      art: "assets/crew/prxnce-bg.jpg",
-      discordId: "914504297885102140",
-      bio: ["life sucks, music heal"],
-      music: { title: "kanta ni prxnce", artist: "", src: "assets/music/prxnce.mp3" }  // palitan ang title/artist
-    },
+    
     
     
     
