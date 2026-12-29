@@ -98,21 +98,7 @@ window.TW = {
         "src": "assets/music/kushy-my8eolh7.mp3"
       }
     },
-    {
-      "name": "XUA",
-      "avatar": "assets/crew/xua-my8ewqay.webp",
-      "discordId": "820663168447283230",
-      "bio": [
-        "love tastes like poison."
-      ],
-      "scene": "video",
-      "bg": "assets/bg/xua-my8ewqay.mp4",
-      "music": {
-        "title": "kushy",
-        "artist": "",
-        "src": "assets/music/xua-my8ewqay.mp3"
-      }
-    }
+    
     
     
     
