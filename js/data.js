@@ -199,21 +199,7 @@ window.TW = {
       bio: ["life sucks, music heal"],
       music: { title: "kanta ni prxnce", artist: "", src: "assets/music/prxnce.mp3" }  // palitan ang title/artist
     },
-    {
-      name: "SEI",
-      avatar: "assets/crew/sei.jpg",
-      scene: "silweta",                    // puting likod na kumikinang, itim ang mga mata
-      art: "assets/crew/sei-bg.jpg",
-      accent: "#e8e8e8",                   // puti at itim
-      discordId: "637166250388226058",
-      bio: ["Shiver me timbers"],
-      music: { title: "Painting Pictures", artist: "Superstar Pride", src: "assets/music/sei.mp3" },
-      socials: {
-        soundcloud: "https://soundcloud.com/seiasei",
-        youtube: "https://www.youtube.com/@fourthyyfine",
-        discord: "https://discord.com/users/637166250388226058"
-      }
-    },
+    
     
     
     
