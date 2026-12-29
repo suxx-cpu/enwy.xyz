@@ -174,22 +174,7 @@ window.TW = {
       discordId: "1330251979171037327",
       music: { title: "Kapayapaan", artist: "Loonie feat. Donnalyn Bartolome & KV", src: "assets/music/javiii.mp3" }
     },
-    {
-      name: "SKY", handle: "Sky Dimatibag",
-      avatar: "assets/crew/sky.jpg",
-      scene: "ukit",                        // 3D na lumang ukit gamit ang sarili niyang art
-      art: "assets/crew/sky-bg.jpg",
-      discordId: "1065987111372726353",
-      bio: ["The bond that links your true family is not one of blood, but of respect and joy in each other’s life."],
-      // ilagay ang mp3 sa assets/music/sky.mp3
-      music: { title: "Meditate", artist: "Mistah Lefty", src: "assets/music/sky.mp3" },
-      socials: {
-        youtube: "https://www.youtube.com/@SkyyyTVv",
-        tiktok: "https://www.tiktok.com/@skyyytv",
-        kick: "https://kick.com/skyyytv",
-        discord: "https://discord.gg/BymMebhWM"
-      }
-    },
+    
     
     
     
