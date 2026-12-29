@@ -135,25 +135,7 @@ window.TW = {
       bio: ["“Different hustles, different goals, one brotherhood. Loyalty never changes.”"],
       music: { title: "National Treasure", artist: "Drake", src: "assets/music/kloud.mp3" }
     },
-    {
-      name: "YUAN",
-      avatar: "assets/crew/yuan.jpg",
-      discordId: "526442256455172116",
-      extraServers: [                      // dagdag na server sa "MGA SERVER" card niya lang
-        { name: "cuervs.pub", desc: "discord server", tag: "cuervs", members: "", icon: "", color: "#1b1b24", invite: "https://discord.gg/9ddFMzZtc" }
-      ],
-      scene: "video",                     // sariling video bilang 3D background
-      bg: "assets/bg/yuan.mp4",
-      bio: ["no risk, no story"],
-      bgClip: 19,                          // % na tinatanggal sa itaas at ibaba ng video (may mga label doon)
-      music: { title: "Laugh Now Cry Later", artist: "Drake ft. Lil Durk", src: "assets/music/yuan.mp3" },
-      socials: {
-        spotify: "https://open.spotify.com/user/21tqgpjbhg2ju3qrm3nkepkga?si=eb77b4397ac4429b",
-        youtube: "https://www.youtube.com/@Yuancrvs",
-        tiktok: "https://www.tiktok.com/@yuan.cvs",
-        discord: "https://discord.gg/BymMebhWM"
-      }
-    },
+    
     
     
     
