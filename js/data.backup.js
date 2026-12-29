@@ -261,21 +261,7 @@ window.TW = {
         "src": "assets/music/xua-my8bw4yh.mp3"
       }
     },
-    {
-      "name": "SULASOK.TV",
-      "avatar": "assets/crew/sulasok-tv-my8e3aig.jpg",
-      "discordId": "1454430570212757640",
-      "bio": [
-        "ser"
-      ],
-      "scene": "banner",
-      "art": "assets/crew/sulasok-tv-my8e3aig-bg.jpg",
-      "music": {
-        "title": "kloud",
-        "artist": "",
-        "src": "assets/music/sulasok-tv-my8e3aig.mp3"
-      }
-    }
+    
   ],
 
   /* ---------------- GALLERY (3D ring) ---------------- */
