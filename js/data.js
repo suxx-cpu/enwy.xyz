@@ -84,15 +84,7 @@ window.TW = {
       music: { title: "enwy.xyz", artist: "", src: "assets/music/enwy.mp3" }
     },
     
-    {
-      name: "JHAK",
-      avatar: "assets/crew/jhak.jpg",
-      scene: "banner",                     // sariling banner bilang 3D background
-      art: "assets/crew/jhak-bg.jpg",
-      discordId: "1407467075798306967",
-      bio: ["Subo moto!"],
-      music: { title: "Iceman x What Did I Miss", artist: "Drake", src: "assets/music/jhak.mp3" }
-    },
+    
     {
       name: "SEVI", avatar: "assets/crew/sevi.jpg", bio: ["Do for yourself. Fuck everybody else."],
       scene: "langit", art: "assets/crew/sevi-bg.jpg",   // larawan sa dilim, nakatingala sa liwanag
