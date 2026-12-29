@@ -214,16 +214,7 @@ window.TW = {
         discord: "https://discord.com/users/637166250388226058"
       }
     },
-    {
-      name: "MISHI",
-      avatar: "assets/crew/mishi.jpg",
-      scene: "tinta",                      // drawing na tinta: pink / violet na araw na may puting liwanag, mga talulot, gumagalaw na buhok
-      art: "assets/crew/mishi-bg.jpg",     // espesyal ang kulay ng file (pula = drawing, berde = papel, asul = logo): huwag palitan ng ordinaryong larawan
-      discordId: "1390617848996565005",
-      bio: ["thou shall not GAF"],
-      // ilagay ang mp3 sa assets/music/mishi.mp3
-      music: { title: "Clubhouse", artist: "Mac Miller", src: "assets/music/mishi.mp3" }
-    },
+    
     
     
     
