@@ -166,14 +166,7 @@ window.TW = {
       music: { title: "Balewala", artist: "lonnie", src: "assets/music/jinwoo.mp3" }
     },
     { name: "AEZRA" },
-    {
-      name: "JAVIII",
-      avatar: "assets/crew/javiii.jpg",
-      scene: "korona",                     // nagdarasal sa dilim: lumalabas ang liwanag, may sinag mula sa itaas
-      art: "assets/crew/javiii-bg.jpg",
-      discordId: "1330251979171037327",
-      music: { title: "Kapayapaan", artist: "Loonie feat. Donnalyn Bartolome & KV", src: "assets/music/javiii.mp3" }
-    },
+    
     
     
     
