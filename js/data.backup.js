@@ -127,14 +127,7 @@ window.TW = {
       discordId: "1447307871321854104",
       music: { title: "That Part", artist: "Lauren Spencer Smith", src: "assets/music/kapkeyk.mp3" }
     },
-    {
-      name: "KLOUD",
-      avatar: "assets/crew/kloud.jpg",
-      scene: "clouds",                     // dagat ng ulap sa ilalim ng buwan
-      discordId: "1182595395436683326",
-      bio: ["“Different hustles, different goals, one brotherhood. Loyalty never changes.”"],
-      music: { title: "National Treasure", artist: "Drake", src: "assets/music/kloud.mp3" }
-    },
+    
     
     
     
