@@ -88,14 +88,7 @@ window.TW = {
     
     
     
-    {
-      name: "KAPKEYK",
-      avatar: "assets/crew/kapkeyk.jpg",
-      scene: "korona",                     // madilim na dagat: lumalabas ang puting alon, may sinag ng liwanag
-      art: "assets/crew/kapkeyk-bg.jpg",
-      discordId: "1447307871321854104",
-      music: { title: "That Part", artist: "Lauren Spencer Smith", src: "assets/music/kapkeyk.mp3" }
-    },
+    
     
     
     
