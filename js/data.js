@@ -86,14 +86,7 @@ window.TW = {
     
     
     
-    {
-      name: "KISSES", avatar: "assets/crew/kisses.jpg", bio: ["Be careful. The devil has a pretty face."],
-      discordId: "898929979230941236",
-      scene: "silweta", art: "assets/crew/kisses-bg.jpg",   // mga silweta sa maliwanag na bintana
-      accent: "#a44bff",                   // purple
-      music: { title: "kanta ni kisses", artist: "", src: "assets/music/kisses.mp3" },  // palitan ang title/artist
-      socials: { discord: "https://discord.com/users/898929979230941236" }
-    },
+    
     {
       name: "KAIZOU", avatar: "assets/crew/kaizou.jpg", scene: "spades", art: "assets/crew/kaizou-bg.png",
       bio: ["Smoking blunts in the back seat.", "Shhh..."],
