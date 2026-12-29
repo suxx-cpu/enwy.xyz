@@ -165,7 +165,7 @@ window.TW = {
       ],
       music: { title: "Balewala", artist: "lonnie", src: "assets/music/jinwoo.mp3" }
     },
-    { name: "AEZRA" },
+    
     
     
     
