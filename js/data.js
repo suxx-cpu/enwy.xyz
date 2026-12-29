@@ -98,6 +98,26 @@ window.TW = {
         "src": "assets/music/kushy-my8eolh7.mp3"
       }
     },
+    {
+      "name": "XUA",
+      "avatar": "assets/crew/xua-my8f2gmq.webp",
+      "discordId": "820663168447283230",
+      "bio": [
+        "sondẻr"
+      ],
+      "scene": "anino",
+      "art": "assets/crew/xua-my8f2gmq-bg.png",
+      "socials": {
+        "discord": "https://discord.gg/wz6qQbGGq",
+        "tiktok": "https://www.tiktok.com/@yx5hr",
+        "youtube": "https://www.youtube.com/@ٴٴم01\""
+      },
+      "music": {
+        "title": "xua",
+        "artist": "",
+        "src": "assets/music/xua-my8f2gmq.mp3"
+      }
+    }
     
     
     
