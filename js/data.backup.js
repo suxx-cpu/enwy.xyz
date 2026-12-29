@@ -234,18 +234,7 @@ window.TW = {
       bio: ["kay manok lungs"],
       music: { title: "Urong; Sulong", artist: "kiyo, Alisson Shore", src: "assets/music/kelly.mp3" }
     },
-    {
-      name: "PAKYAW",
-      avatar: "assets/crew/pakyaw.jpg",
-      scene: "sumpa",                      // nag-aapoy na marka, umiilaw na mata, mga hiwa, at apoy sa ibaba: may niluluto
-      art: "assets/crew/pakyaw-bg.jpg",
-      bio: ["Nawala dahil may niluluto"],
-      music: { title: "Hanggang Kailan", artist: "Orange and Lemons", src: "assets/music/pakyaw.mp3" },
-      socials: {
-        kick: "https://kick.com/pakyaww",
-        tiktok: "https://www.tiktok.com/@onlypakyaww"
-      }
-    },
+    
     
     
   ],
