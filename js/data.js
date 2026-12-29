@@ -83,14 +83,7 @@ window.TW = {
       // ilagay ang mp3 sa assets/music/manok.mp3
       music: { title: "enwy.xyz", artist: "", src: "assets/music/enwy.mp3" }
     },
-    {
-      name: "PETER",
-      avatar: "assets/crew/jerwin.jpg",
-      scene: "korona",                     // madilim na portrait: liwanag ang lalim, may sinag at alikabok
-      art: "assets/crew/enwy-back.jpg",
-      discordId: "905841112915279873",
-      music: { title: "Do Re Mi", artist: "blackbear", src: "assets/music/jerwin.mp3" }
-    },
+    
     {
       name: "JHAK",
       avatar: "assets/crew/jhak.jpg",
