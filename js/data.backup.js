@@ -85,13 +85,7 @@ window.TW = {
     },
     
     
-    {
-      name: "SEVI", avatar: "assets/crew/sevi.jpg", bio: ["Do for yourself. Fuck everybody else."],
-      scene: "langit", art: "assets/crew/sevi-bg.jpg",   // larawan sa dilim, nakatingala sa liwanag
-      discordId: "855390015940984853",
-      music: { title: "kanta ni sevi", artist: "", src: "assets/music/sevi.mp3" },  // palitan ang title/artist
-      socials: { discord: "https://discord.com/users/855390015940984853" }
-    },
+    
     {
       name: "KISSES", avatar: "assets/crew/kisses.jpg", bio: ["Be careful. The devil has a pretty face."],
       discordId: "898929979230941236",
