@@ -246,21 +246,7 @@ window.TW = {
         tiktok: "https://www.tiktok.com/@onlypakyaww"
       }
     },
-    {
-      "name": "XUA",
-      "avatar": "assets/crew/xua-my8bw4yh.jpg",
-      "discordId": "820663168447283230",
-      "bio": [
-        "XUA"
-      ],
-      "scene": "banner",
-      "art": "assets/crew/xua-my8bw4yh-bg.jpg",
-      "music": {
-        "title": "sa",
-        "artist": "",
-        "src": "assets/music/xua-my8bw4yh.mp3"
-      }
-    },
+    
     
   ],
 
