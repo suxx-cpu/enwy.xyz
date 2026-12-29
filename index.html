@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+
+<html data-theme="dark" lang="tl">
+<head>
+<meta charset="utf-8"/>
+<!-- on the web every profile has its own address (/Manok …): keep files loading from the root there -->
+<script>if (/^https?:$/.test(location.protocol)) { document.write('<base href="/">'); if (/^\/[^\/.]+\/?$/.test(location.pathname)) document.documentElement.classList.add('deep'); }</script>
+<script src="js/guard.js"></script>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>SUPERLIGHT wrld</title>
+<meta content="SUPERLIGHT wrld — isang mundo ng mga SUPERLIGHT." name="description"/>
+<meta content="#050505" name="theme-color"/>
+<link href="assets/icon-48.png" rel="icon" sizes="48x48" type="image/png"/>
+<link href="assets/icon-192.png" rel="icon" sizes="192x192" type="image/png"/>
+<link href="assets/icon-192.png" rel="apple-touch-icon"/>
+<meta content="assets/logo.png" property="og:image"/>
+<link as="image" href="assets/logo-face.webp" rel="preload"/>
+<link as="image" href="assets/logo-text.png" rel="preload"/>
+<link as="image" href="assets/logo-word.png" rel="preload"/>
+<script>(function(){try{var t=localStorage.getItem('tw-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="external/fonts.googleapis.com/css2" rel="stylesheet"/>
+<link href="css/style.css" rel="stylesheet"/>
+<link href="css/gate.css" rel="stylesheet"/>
+</head>
+<body>
+<!-- ============ atmosphere ============ -->
+<canvas aria-hidden="true" id="void"></canvas>
+<div aria-hidden="true" class="vignette"></div>
+<div aria-hidden="true" class="grain"></div>
+<!-- ============ loader ============ -->
+<div aria-label="Loading SUPERLIGHT wrld" class="loader" id="loader" role="status">
+<i aria-hidden="true" class="ld-slash"></i>
+<i aria-hidden="true" class="ld-flash"></i>
+<div class="ld-stage">
+<div aria-hidden="true" class="ld-aura"></div>
+<div aria-hidden="true" class="ld-rays"></div>
+<!-- sigil: rotating baybayin ring + emerging face -->
+<div aria-hidden="true" class="ld-sigil">
+<svg class="ld-ring" viewbox="0 0 200 200">
+<defs><path d="M100,100 m-86,0 a86,86 0 1,1 172,0 a86,86 0 1,1 -172,0" id="ldCirc"></path></defs>
+<circle class="ld-ring-ticks" cx="100" cy="100" r="94"></circle>
+<circle class="ld-ring-prog" cx="100" cy="100" id="ldRing" pathlength="100" r="94"></circle>
+<g class="ld-ring-spin"><text><textpath href="#ldCirc" textlength="536">ᜆᜄᜉᜐ᜔ᜎᜅ᜔ · ᜋᜓᜈ᜔ᜇᜓ · ᜆᜄᜉᜐ᜔ᜎᜅ᜔ · ᜃᜋᜆᜌᜈ᜔ ·</textpath></text></g>
+</svg>
+<div class="ld-face">
+<img alt="" class="ld-smoke" draggable="false" src="assets/logo-face.webp"/>
+<img alt="" class="ld-face-img" draggable="false" src="assets/logo-face.webp"/>
+<span class="ld-eye"></span>
+</div>
+</div>
+<!-- ash: thousands of embers that build the face in 3D as the site loads -->
+<canvas aria-hidden="true" class="ld-dust" id="ldDust"></canvas>
+<!-- wordmark: ghost + fill revealed by progress -->
+<div class="ld-word">
+<img alt="" class="ld-word-ghost" draggable="false" src="assets/wordmark.png"/>
+<span class="ld-word-fill"><img alt="SUPERLIGHT" draggable="false" src="assets/wordmark.png"/></span>
+</div>
+<p class="ld-quote">“I am death, and I come to all, in the end.”</p>
+</div>
+<!-- hud -->
+<div aria-hidden="true" class="ld-hud ld-tl">SYS://SUPERLIGHT.WRLD<br/><span class="ld-blink">●</span> INITIALIZING</div>
+<div aria-hidden="true" class="ld-hud ld-tr">PH · <span id="ldClock">--:--:--</span><br/>v.∞ / WRLD</div>
+<div class="ld-foot">
+<div class="ld-row">
+<span class="ld-status" id="ldStatus">ginigising ang mga patay</span>
+<span class="ld-count"><b id="ldCount">000</b><small>%</small></span>
+</div>
+<div class="ld-bar"><i id="ldBar"></i><em id="ldDrop"></em></div>
+</div>
+</div>
+<!-- ============ page wipe ============ -->
+<div aria-hidden="true" class="wipe" id="wipe">
+<i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i>
+<img alt="" class="wipe-txt" src="assets/wordmark.png"/>
+</div>
+<!-- ============ nav ============ -->
+<header class="nav" id="nav">
+<a class="brand" href="#home">
+<span aria-hidden="true" class="brand-mark"></span>
+<img alt="SUPERLIGHT" class="brand-logo" src="assets/wordmark.png"/>
+<em class="brand-wrld">wrld</em>
+</a>
+<nav class="links" id="links">
+<a data-route="home" href="#home"><i>01</i><span>Home</span></a>
+<a data-route="gallery" href="#gallery"><i>02</i><span>Gallery</span></a>
+<a data-route="crew" href="#crew"><i>03</i><span>Family</span></a>
+<a data-route="angkan" href="#angkan"><i>04</i><span>Angkan</span></a>
+</nav>
+<div class="tools">
+<a aria-label="Discord" class="icon-btn" href="#" id="discord" rel="noopener" target="_blank">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M20.317 4.37a19.79 19.79 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.865-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.74 19.74 0 0 0 3.677 4.37a.07.07 0 0 0-.032.028C.533 9.046-.32 13.58.099 18.058a.082.082 0 0 0 .031.056 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.873-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.1 13.1 0 0 1-1.872-.892.077.077 0 0 1-.008-.128c.126-.094.252-.192.372-.291a.074.074 0 0 1 .078-.01c3.927 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .079.01c.12.099.246.198.373.292a.077.077 0 0 1-.007.127 12.3 12.3 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.029 19.84 19.84 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03ZM8.02 15.331c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.086-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.095 2.157 2.42 0 1.332-.946 2.418-2.157 2.418Z" fill="currentColor"></path></svg>
+</a>
+<button aria-label="Palitan ang theme" class="icon-btn" id="theme">
+<svg aria-hidden="true" class="ic-sun" viewbox="0 0 24 24"><circle cx="12" cy="12" fill="none" r="4" stroke="currentColor" stroke-width="1.6"></circle><path d="M12 2v2M12 20v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M2 12h2M20 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"></path></svg>
+<svg aria-hidden="true" class="ic-moon" viewbox="0 0 24 24"><path d="M20.5 13.2A8.5 8.5 0 1 1 10.8 3.5a6.6 6.6 0 0 0 9.7 9.7Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"></path></svg>
+</button>
+<button aria-label="Menu" class="burger" id="burger"><i></i><i></i></button>
+</div>
+</header>
+<main id="main">
+<!-- ===================== HOME ===================== -->
+<section class="page" data-page="home" id="page-home">
+<!-- a movie poster: the face fills the frame behind, the title sits low on the left -->
+<div aria-hidden="true" class="poster-face" id="posterFace">
+<div class="pf-in">
+<img alt="" class="lg-smoke" draggable="false" src="assets/logo-face.webp"/>
+<img alt="" class="lg-face" draggable="false" src="assets/logo-face.webp"/>
+<span class="lg-eye"></span>
+</div>
+</div>
+<div aria-hidden="true" class="poster-leak"><i></i><i></i></div>
+<div aria-hidden="true" class="poster-shade"></div>
+<div aria-hidden="true" class="poster-bars"></div>
+<div class="poster-copy">
+<h1 class="sr-only">SUPERLIGHT wrld — "I am death, and I come to all, in the end."</h1>
+<p class="poster-kicker rv" style="--d:1"><i></i>isang handog ng SUPERLIGHT wrld</p>
+<div class="logo-wrap rv" style="--d:2">
+<div aria-hidden="true" class="logo-3d" id="logo3d">
+<div class="lg-text" id="logoText"></div>
+</div>
+</div>
+<p class="tagline rv" style="--d:3"><span id="typed"></span><i class="caret"></i></p>
+<a class="btn-enter rv" href="#crew" style="--d:4"><i aria-hidden="true" class="be-glow"></i><i aria-hidden="true" class="be-sheen"></i><span>Family</span><b>→</b></a>
+</div>
+<div class="hud tl rv" style="--d:5">SYS://SUPERLIGHT.WRLD<br/>STATUS <b class="blink">● ONLINE</b></div>
+<div class="hud bl rv" id="clock" style="--d:6">PH --:--:--</div>
+<div class="hud br rv" style="--d:6">14.5995° N · 120.9842° E<br/>SOMEWHERE IN THE <b>WRLD</b></div>
+</section>
+<!-- ===================== GALLERY ===================== -->
+<section class="page" data-page="gallery" id="page-gallery">
+<header class="page-head">
+<span class="kicker rv">// 02 — mga alaala</span>
+<h2 class="goth chrome rv" style="--d:1">Gallery</h2>
+</header>
+<div class="ring-scene rv" id="ringScene" style="--d:3">
+<div aria-hidden="true" class="ring-floor"></div>
+<div class="ring" id="ring"></div>
+</div>
+<div class="ring-meta rv" style="--d:4">
+<button aria-label="Previous" class="arrow" id="ringPrev">←</button>
+<span class="ring-count" id="ringCount">01 / 01</span>
+<span class="ring-cap" id="ringCap"></span>
+<button aria-label="Next" class="arrow" id="ringNext">→</button>
+</div>
+</section>
+<!-- ===================== CREW ===================== -->
+<section class="page" data-page="crew" id="page-crew">
+<div aria-hidden="true" class="crew-bg"><div class="crew-bg-track" id="crewBg"></div></div>
+<nav aria-label="Crew progress" class="crew-rail rv" id="crewRail" style="--d:6"></nav>
+<div class="crew-grid">
+<aside class="crew-info" id="crewInfo">
+<div aria-hidden="true" class="crew-num" id="crewNum">01</div>
+<div class="crew-index rv"><b id="crewIdx">01</b><span>/</span><span id="crewTotal">01</span></div>
+<div class="profile rv" style="--d:1">
+<div class="avatar">
+<i aria-hidden="true" class="av-glow"></i>
+<svg aria-hidden="true" class="avatar-ring" viewbox="0 0 120 120">
+<defs><path d="M60,60 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0" id="circ"></path></defs>
+<text><textpath href="#circ" textlength="324">SUPERLIGHT · WRLD · SUPERLIGHT · WRLD · </textpath></text>
+</svg>
+<i aria-hidden="true" class="av-orbit o1"></i>
+<i aria-hidden="true" class="av-orbit o2"></i>
+<div class="av-disc"><img alt="" id="crewAvatar"/><i aria-hidden="true" class="av-sheen"></i></div>
+</div>
+<div class="who">
+<h2 class="crew-name" id="crewName">—</h2>
+<p class="crew-handle" id="crewHandle"></p>
+</div>
+</div>
+<p class="crew-role rv" id="crewRole" style="--d:2"></p>
+</aside>
+<div class="stage rv" id="stage" style="--d:2">
+<div class="stack" id="stack"></div>
+<div aria-hidden="true" class="stage-shadow"></div>
+</div>
+</div>
+</section>
+<!-- ===================== ANGKAN ===================== -->
+<section class="page" data-page="angkan" id="page-angkan">
+<header class="page-head">
+<h2 class="goth chrome rv" style="--d:1">Angkan</h2>
+</header>
+<div class="orb rv" id="orb" style="--d:2">
+<canvas aria-hidden="true" class="orb-lines" id="orbLines"></canvas>
+<div aria-hidden="true" class="orb-core">
+<i class="o-ring r1"></i><i class="o-ring r2"></i><i class="o-ring r3"></i>
+<img alt="" class="orb-face" draggable="false" src="assets/logo-face.webp"/>
+</div>
+<button class="orb-founder" id="orbCore">
+<span class="of-ava"><img alt="" draggable="false" id="orbCoreAva"/></span>
+<span class="of-badge"><i aria-hidden="true" class="slash"></i><span id="orbCoreBadge">FOUNDER</span></span>
+<b class="of-name" id="orbCoreName"></b>
+</button>
+</div>
+<div class="orb-meta rv" style="--d:3">
+<span class="orb-count" id="orbCount">00 SUPERLIGHT</span>
+<span class="orb-pick" id="orbPick"></span>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="foot-l">
+<span>© <span id="year">2024</span> SUPERLIGHT wrld. All rights reserved.</span>
+<span class="sep">/</span>
+<span class="made"><i aria-hidden="true" class="slash"></i><em>"I am death, and I come to all, in the end."</em></span>
+</div>
+<nav class="foot-r">
+<a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#crew">Family</a><a href="#angkan">Angkan</a>
+</nav>
+</footer>
+<!-- ============ lightbox ============ -->
+<div aria-hidden="true" class="lightbox" id="lightbox">
+<button class="lb-close" id="lbClose">ISARA ✕</button>
+<button aria-label="Previous" class="arrow lb-prev" id="lbPrev">←</button>
+<figure class="lb-fig">
+<img alt="" id="lbImg"/>
+<video hidden="" id="lbVid" loop="" playsinline=""></video>
+<figcaption><span id="lbNo"></span><span id="lbCap"></span></figcaption>
+</figure>
+<button aria-label="Next" class="arrow lb-next" id="lbNext">→</button>
+</div>
+<!-- ============ 3D profile view (opens from the crew stack) ============ -->
+<div aria-hidden="true" aria-label="Member profile" class="pv idle" id="pv" role="dialog">
+<canvas aria-hidden="true" class="pv-gl" id="pvGL"></canvas>
+<div class="pv-bg" id="pvBg">
+<img alt="" draggable="false" id="pvBgImg"/>
+<video id="pvBgVid" loop="" muted="" playsinline=""></video>
+<div class="pv-shade"></div>
+</div>
+<!-- endless red grid floor + horizon glow -->
+<div aria-hidden="true" class="pv-floor"><div class="pv-floor-grid" id="pvFloorGrid"></div></div>
+<div aria-hidden="true" class="pv-horizon"></div>
+<canvas aria-hidden="true" class="pv-embers" id="pvEmbers"></canvas>
+<div aria-hidden="true" class="pv-hud" id="pvHud"></div>
+<div aria-hidden="true" class="pv-frame"><i></i><i></i><i></i><i></i></div>
+<!-- top bar -->
+<button class="pv-back" id="pvBack"><span>←</span> BACK</button>
+<div aria-hidden="true" class="pv-top">
+<span class="slash"></span>
+<span>SUPERLIGHT <em>//</em> PROFILE <b id="pvTopName">—</b> <em>//</em> <i id="pvSceneName"></i></span>
+</div>
+<div class="pv-nav">
+<button aria-label="Previous member" class="arrow" id="pvPrev">←</button>
+<span id="pvIdx">01 / 01</span>
+<button aria-label="Next member" class="arrow" id="pvNext">→</button>
+</div>
+<div class="pv-scene" id="pvScene">
+<div class="pv-stage" id="pvStage">
+<!-- huge outlined name, far back in depth -->
+<div aria-hidden="true" class="pv-ghost"><div class="pv-ghost-track" id="pvGhost"></div></div>
+<!-- left column: music + clock -->
+<div class="pv-col pv-col-l">
+<section class="pv-card pv-music" style="--f:0">
+<i aria-hidden="true" class="pv-glare"></i>
+<header class="pv-card-head">
+<span class="pv-label"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="1.8"></path><circle cx="6" cy="18" fill="none" r="3" stroke="currentColor" stroke-width="1.8"></circle><circle cx="17" cy="16" fill="none" r="3" stroke="currentColor" stroke-width="1.8"></circle></svg>NOW PLAYING</span>
+<span aria-hidden="true" class="eq"><i></i><i></i><i></i><i></i><i></i></span>
+</header>
+<div class="pv-player" id="pvPlayer">
+<div aria-hidden="true" class="pv-disc">
+<div class="pv-vinyl"><img alt="" class="pv-cover" id="pvCover"/><i class="pv-hole"></i></div>
+<i class="pv-arm"></i>
+</div>
+<div class="pv-track">
+<h4 class="pv-song" id="pvSong"></h4>
+<p class="pv-artist" id="pvArtist"></p>
+</div>
+<div class="pv-prog" id="pvProg"><i id="pvProgBar"></i></div>
+<div class="pv-times"><span id="pvCur">0:00</span><span id="pvDur">0:00</span></div>
+<div class="pv-controls">
+<label class="pv-vol">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"></path><path d="M16.5 8.5a5 5 0 0 1 0 7" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.6"></path></svg>
+<input aria-label="Volume" id="pvVol" max="1" min="0" step="0.01" type="range" value="0.45"/>
+</label>
+<button aria-label="Play / pause" class="pv-play" id="pvPlay">
+<svg aria-hidden="true" class="i-play" viewbox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"></path></svg>
+<svg aria-hidden="true" class="i-pause" viewbox="0 0 24 24"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z" fill="currentColor"></path></svg>
+</button>
+</div>
+</div>
+</section>
+<section class="pv-card pv-clock" style="--f:1">
+<i aria-hidden="true" class="pv-glare"></i>
+<div aria-hidden="true" class="pv-clock-dial"><i class="h" id="pvHandH"></i><i class="m" id="pvHandM"></i><i class="c"></i></div>
+<div class="pv-clock-txt">
+<p class="pv-loc"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.8"></path><circle cx="12" cy="9.5" fill="none" r="2.5" stroke="currentColor" stroke-width="1.8"></circle></svg><span id="pvLoc"></span></p>
+<div class="pv-time" id="pvTime">--:--</div>
+<p class="pv-date"><span id="pvDate"></span></p>
+</div>
+</section>
+</div>
+<!-- center: identity standing on the altar -->
+<div class="pv-center">
+<div aria-hidden="true" class="pv-beam"></div>
+<div class="pv-ava" style="--d:0">
+<div class="pv-ava-in">
+<div aria-hidden="true" class="pv-deco"></div>
+<svg aria-hidden="true" class="pv-ticks" viewbox="0 0 100 100"><circle cx="50" cy="50" pathlength="120" r="48"></circle></svg>
+<img alt="" id="pvAva"/>
+<span class="pv-status" id="pvStatus" title="offline"></span>
+</div>
+</div>
+<span class="pv-pill" id="pvPill" style="--d:1"><i></i><b id="pvPillTxt">OFFLINE</b></span>
+<span class="pv-badge" style="--d:2"><i aria-hidden="true" class="slash"></i><span id="pvBadge">SUPERLIGHT</span></span>
+<div class="pv-namewrap" id="pvNameWrap" style="--d:3"><h2 class="pv-name" id="pvName"></h2></div>
+<p class="pv-handle" style="--d:4"><span id="pvHandle"></span><span class="pv-user" id="pvUser"></span></p>
+<p class="pv-bio" style="--d:5"><span id="pvBio"></span><i class="caret"></i></p>
+<div class="pv-stats" id="pvStats" style="--d:6"></div>
+<div class="pv-actions" style="--d:7">
+<button aria-label="Like" aria-pressed="false" class="pv-like" id="pvLike">
+<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-9.2-9.4C1.7 7.8 3.9 4.5 7.3 4.5c2 0 3.5 1.1 4.7 2.7 1.2-1.6 2.7-2.7 4.7-2.7 3.4 0 5.6 3.3 4.5 6.6-1.7 4.8-9.2 9.4-9.2 9.4z"></path></svg>
+<b id="pvLikes">0</b>
+</button>
+<span class="pv-views"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"></path><circle cx="12" cy="12" fill="none" r="3" stroke="currentColor" stroke-width="1.8"></circle></svg><b id="pvViews">0</b></span>
+<div class="pv-socials" id="pvSocials"></div>
+</div>
+</div>
+<!-- right column: live discord + servers -->
+<div class="pv-col pv-col-r">
+<section class="pv-card pv-live" style="--f:2">
+<i aria-hidden="true" class="pv-glare"></i>
+<header class="pv-card-head">
+<span class="pv-label pv-label-r"><i class="pv-dot"></i>LIVE SA DISCORD</span>
+</header>
+<div class="pv-activity" id="pvAct">
+<img alt="" id="pvActImg"/>
+<div class="pv-act-txt">
+<small id="pvActLabel">KUMOKONEKTA</small>
+<b id="pvActTitle">…</b>
+<span id="pvActSub"></span>
+</div>
+<span class="pv-act-time" id="pvActTime"></span>
+<i class="pv-act-bar"><i id="pvActBar"></i></i>
+</div>
+</section>
+<section class="pv-card pv-srv" style="--f:3">
+<i aria-hidden="true" class="pv-glare"></i>
+<header class="pv-card-head">
+<span class="pv-label pv-label-r">// MGA SERVER</span>
+</header>
+<div class="pv-servers" id="pvServers"></div>
+</section>
+</div>
+</div>
+</div>
+<!-- crew dock: jump to anyone -->
+<nav aria-label="Crew" class="pv-dock" id="pvDock"></nav>
+<audio id="pvAudio" preload="none"></audio>
+</div>
+<script src="js/data.js"></script>
+<script src="js/shadow.js"></script>
+<!-- art.js holds the backgrounds inline, needed only when the page is opened as a file; on the web they load from assets/ -->
+<script>if (!/^https?:$/.test(location.protocol)) document.write('<script src="js/art.js?v=21"><\/script>');</script>
+<script src="js/gate.js"></script>
+<script src="js/main.js"></script>
+<script src="js/orbit.js?v=2"></script>
+</body>
+</html>

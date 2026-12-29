@@ -1,0 +1,39 @@
+/* gate -> home -> Family (orbit) -> profile. The crew card view is replaced by the orbit. */
+body.solo #loader, body.solo .orbit-toggle, body.solo[data-route="crew"] .foot,
+body.solo #page-crew > :not(.orbit) { display: none !important; }
+body.solo #page-crew { height: 100vh; height: 100svh; min-height: 0; }
+body.solo .orbit { background: #101010; }
+body.solo .orbit::before, body.solo .orbit::after { border-color: #ffffff14; }
+body.solo .orbit-line { border-color: #ffffff12; }
+body.solo .orbit-word { filter: drop-shadow(0 18px 34px #30303088); }
+body.solo .orbit-face img { aspect-ratio: 1; border-radius: 50%; }
+
+.gate { position: fixed; inset: 0; z-index: 10000; background: #101010; color: #e8e6e3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 34px; font: 600 11px/1 Manrope, system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase; transition: opacity .5s, visibility .5s; }
+.gate.gone { opacity: 0; visibility: hidden; }
+.gate::before { content: ""; position: absolute; width: min(98vmin, 940px); aspect-ratio: 1; border-radius: 50%; border: 1px dashed #ffffff0d; pointer-events: none; }
+.gate > * { position: relative; }
+.gate p { margin: 0; opacity: .6; }
+.gate canvas { width: min(82vw, 520px); height: auto; filter: drop-shadow(8px 10px 0 #141414) drop-shadow(0 18px 34px #30303088); }
+.gate button { background: none; border: 0; color: inherit; font: inherit; letter-spacing: inherit; text-transform: inherit; cursor: pointer; }
+.gate-tap { display: flex; align-items: center; gap: 34px; padding: 12px; }
+.gate button.gate-tap { font-size: 15px; letter-spacing: .34em; font-weight: 800; }
+.gate-tap::before, .gate-tap::after { content: ""; width: 52px; height: 1px; background: #ffffff; }
+.gate-row { display: flex; gap: 22px; align-items: center; }
+.gate-row b::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 8px; border-radius: 50%; background: #ffffff; }
+.gate .gate-sound { opacity: .6; padding: 8px; }
+.gate i { position: absolute; width: 22px; height: 22px; border: solid #ffffff40; border-width: 1px 0 0 1px; }
+.gate i:nth-of-type(1) { top: 30px; left: 34px; }
+.gate i:nth-of-type(2) { top: 30px; right: 34px; transform: scaleX(-1); }
+.gate i:nth-of-type(3) { bottom: 30px; left: 34px; transform: scaleY(-1); }
+.gate i:nth-of-type(4) { bottom: 30px; right: 34px; transform: scale(-1); }
+.gate small { position: absolute; bottom: 46px; font: inherit; opacity: .5; }
+.gate small.l { left: 52px; } .gate small.r { right: 52px; }
+
+/* black and white everywhere except the profiles (orbit faces, profile view) */
+#void, #page-home, #page-gallery, #lightbox { filter: grayscale(1); }
+html { background: #000; }
+body.solo .orbit-face { filter: brightness(var(--d, 1)); }
+.pv { --red: #ff1f3d;--red-d: #7a0012;--red-glow: rgba(255, 31, 61, .55); }
+#theme { display: none; }
+body.solo .orbit, .gate { background: #000; }
+::selection { background: #fff; color: #000; }
