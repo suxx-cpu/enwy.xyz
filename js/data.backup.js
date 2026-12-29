@@ -87,17 +87,7 @@ window.TW = {
     
     
     
-    {
-      name: "KAIZOU", avatar: "assets/crew/kaizou.jpg", scene: "spades", art: "assets/crew/kaizou-bg.png",
-      bio: ["Smoking blunts in the back seat.", "Shhh..."],
-      discordId: "840973126266781738",
-      music: { title: "Laugh Now Cry Later", artist: "Drake ft. Lil Durk", src: "assets/music/kaizou.mp3" },
-      socials: {
-        youtube: "https://www.youtube.com/@xyz.kaizou",
-        facebook: "https://www.facebook.com/profile.php?id=100089660842984",
-        discord: "https://discord.com/users/840973126266781738"
-      }
-    },
+    
     {
       name: "KAPKEYK",
       avatar: "assets/crew/kapkeyk.jpg",
